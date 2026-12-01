@@ -7,13 +7,13 @@ import HomeClient from "./HomeClient";
 const partners = [
   {
     id: 1,
-    name: "247 VC",
-    logo: "247vclogo.png",
+    name: "Campus Fund",
+    logo: "campusfund-logo.png",
   },
   {
     id: 2,
-    name: "BVC",
-    logo: "BVClogo.png",
+    name: "Raise Money Ventures",
+    logo: "raisemoney-logo.png",
   },
 ];
 
@@ -229,19 +229,20 @@ export default async function Home() {
 
           <div className="grid gap-4 sm:grid-cols-2">
             {partners.map((partner) => (
-              <div key={partner.id} className="scout-panel group flex items-center gap-5 p-4">
-                <div className="flex h-16 w-28 shrink-0 items-center justify-center rounded-[2px] bg-[#F8FAFC] px-3 py-2">
+              <div key={partner.id} className="scout-panel group flex flex-col gap-4 p-4">
+                <div className="flex h-24 w-full items-center justify-center rounded-[2px] bg-white px-4 py-3">
                   <Image
                     src={`/${partner.logo}`}
                     alt={`${partner.name} logo`}
-                    width={180}
-                    height={76}
+                    width={320}
+                    height={96}
+                    sizes="320px"
                     className="h-full w-full object-contain"
                   />
                 </div>
                 <div className="min-w-0">
                   <p className="font-mono text-[0.62rem] uppercase tracking-[0.2em] text-[#94A3B8]">Partner</p>
-                  <h3 className="font-display mt-1 text-xl font-bold text-[#F8FAFC]">{partner.name}</h3>
+                  <h3 className="font-display mt-1 text-balance text-xl font-bold leading-snug text-[#F8FAFC]">{partner.name}</h3>
                 </div>
               </div>
             ))}
